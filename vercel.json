@@ -3,7 +3,9 @@
     { "source": "/", "destination": "/rammandir.framer.website/index.html" },
     { "source": "/wedding-config.js", "destination": "/rammandir.framer.website/wedding-config.js" },
     { "source": "/couple-placeholder.svg", "destination": "/rammandir.framer.website/couple-placeholder.svg" },
-    { "source": "/shree-ganeshaya-namah.svg", "destination": "/rammandir.framer.website/shree-ganeshaya-namah.svg" }
+    { "source": "/KT-main.PNG", "destination": "/rammandir.framer.website/KT-main.PNG" },
+    { "source": "/shree-ganeshaya-namah.svg", "destination": "/rammandir.framer.website/shree-ganeshaya-namah.svg" },
+    { "source": "/couple-gallery/:path*", "destination": "/rammandir.framer.website/couple-gallery/:path*" }
   ],
   "headers": [
     {

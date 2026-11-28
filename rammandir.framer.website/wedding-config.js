@@ -84,7 +84,8 @@ window.WEDDING_CONFIG = {
   coupleMessage:
     "Our hearts are full and our smiles wide, we can hardly believe our dreamy eyed teen selves made it here! We’re ready to make memories that last a lifetime, and they’ll be incomplete without you by our side. Come celebrate our love, share our joy, eat till you can’t move and help us make this day a beautiful, laughter-filled blur we’ll never forget!",
 
-  couplePhotoPlaceholder: "./couple-placeholder.svg",
+  couplePhotoPlaceholder: "./KT-main.PNG",
+  mainCouplePhoto: "./KT-main.PNG",
 
   // 2 February 2027, 5:00 PM IST (Asia/Kolkata, UTC+05:30)
   countdownTargetISO: "2027-02-02T17:00:00+05:30",
