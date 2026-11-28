@@ -273,6 +273,13 @@
       line-height: 1.15 !important;
       white-space: nowrap !important;
     }
+    .framer-1dzhq69 {
+      top: 39px !important;
+    }
+    .framer-1dzhq69 p {
+      --framer-font-size: clamp(12.5px, 3.2vw, 15px) !important;
+      font-size: clamp(12.5px, 3.2vw, 15px) !important;
+    }
     .framer-11pb6l p, .framer-12vjx0g p, .framer-12x3yp p, .framer-13cqj0f p,
     .framer-191j49k p, .framer-19xnnz p, .framer-1c4ox9r p, .framer-1c99djv p,
     .framer-1crws7x p, .framer-1imzz0h p, .framer-1n7ug19 p, .framer-1odjzlb p,
@@ -303,12 +310,24 @@
     .framer-16wl77i { top: 1835px !important; }
     .framer-11asyj8 { top: 1904px !important; }
     .framer-g74md3-container { top: 1927px !important; }
+    .framer-16kp6e7 { top: 49px !important; }
+    .framer-16kp6e7 p {
+      --framer-font-size: clamp(14px, 2.0vw, 18px) !important;
+      font-size: clamp(14px, 2.0vw, 18px) !important;
+      white-space: nowrap !important;
+    }
   }
   /* Desktop (>= 1200px) */
   @media (min-width: 1200px) {
     .framer-1jub37s { top: 1657px !important; }
     .framer-qqvm6f { top: 2236px !important; }
     .framer-10jtawo { top: 2458px !important; }
+    .framer-1663sua { top: 64px !important; }
+    .framer-1663sua p {
+      --framer-font-size: clamp(24px, 2.15vw, 31px) !important;
+      font-size: clamp(24px, 2.15vw, 31px) !important;
+      white-space: nowrap !important;
+    }
   }
   /* Ensure countdown digits have crisp contrast */
   .framer-dpi7wo-container,
@@ -317,11 +336,27 @@
     filter: drop-shadow(0 1px 2px rgba(95, 37, 15, 0.18));
   }
   /* Main Couple Photograph (KT-main) Showcase */
+  .framer-98eqjf, .framer-1hm5mtp, .framer-12tiy0u {
+    background-color: #FFEFE2 !important;
+  }
+  .framer-12tiy0u::before, .framer-1hm5mtp::before, .framer-98eqjf::before {
+    content: "";
+    position: absolute;
+    top: -68px;
+    left: 0;
+    right: 0;
+    height: 46px;
+    background: linear-gradient(to bottom, rgb(255, 239, 226) 0%, rgba(255, 239, 226, 0) 100%);
+    pointer-events: none;
+    z-index: 1;
+  }
   .kt-main-card {
-    background: linear-gradient(135deg, #FDF4E7 0%, #F8E7CE 50%, #F2D8B3 100%) !important;
+    background: #FFEFE2 !important;
     box-sizing: border-box !important;
   }
   .kt-main-inner {
+    position: relative;
+    z-index: 3;
     width: 100%;
     height: 100%;
     padding: 18px 20px;
@@ -334,6 +369,7 @@
     width: 100%;
     max-width: 1120px;
     margin: 0 auto;
+    background: linear-gradient(135deg, #FDF4E7 0%, #F8E7CE 50%, #F2D8B3 100%);
     border: 2px solid #DDA45D;
     border-radius: 16px;
     position: relative;
@@ -395,28 +431,51 @@
     box-shadow: 0 12px 32px rgba(95, 37, 15, 0.16);
     display: block;
   }
+  .kt-outer-cap, .kt-outer-mid, .kt-outer-mid2, .kt-outer-mid3, .kt-outer-mid4 {
+    display: none;
+    pointer-events: none;
+  }
   @media (min-width: 1200px) {
     .framer-1yoh3c5.kt-main-card {
-      height: 910px !important;
+      height: 980px !important;
       aspect-ratio: auto !important;
-      padding: 16px 24px 110px !important;
+      padding: 76px 72px 150px !important;
+    }
+    .framer-1yoh3c5 .kt-main-frame {
+      max-width: 720px;
     }
     .kt-main-photo {
-      max-height: 610px;
+      max-height: 575px;
     }
   }
   @media (min-width: 768px) and (max-width: 1199.98px) {
     .framer-1sik9du.kt-main-card {
-      height: 700px !important;
+      height: 820px !important;
       aspect-ratio: auto !important;
-      padding: 14px 20px 30px !important;
-      z-index: 2 !important;
+      padding: 58px 42px 145px !important;
+      z-index: -1 !important;
+    }
+    .framer-1sik9du .kt-outer-cap {
+      display: block;
+      position: absolute;
+      top: -7px;
+      left: 0;
+      right: 0;
+      height: 285px;
+      background-image: url("../framerusercontent.com/images/Ta8VvaJo4SZuTcgz4N8iLLSsLE_width=864&height=5217.webp");
+      background-size: 100% auto;
+      background-position: top center;
+      background-repeat: no-repeat;
+      z-index: 2;
     }
     .framer-1hm5mtp > :not(.framer-1sik9du) {
-      translate: 0 220px !important;
+      translate: 0 230px !important;
+    }
+    .framer-13ss7kg {
+      clip-path: inset(48px 0 0 0) !important;
     }
     .kt-main-photo {
-      max-height: 490px;
+      max-height: 455px;
     }
   }
   @media (max-width: 767.98px) {
@@ -426,22 +485,64 @@
       left: 0 !important;
       right: 0 !important;
       width: 100% !important;
-      height: 590px !important;
+      height: 700px !important;
       aspect-ratio: auto !important;
-      padding: 10px 14px 24px !important;
-      z-index: 2 !important;
+      padding: 42px 26px 135px !important;
+      z-index: -1 !important;
+    }
+    .framer-8pviyw .kt-outer-cap,
+    .framer-8pviyw .kt-outer-mid,
+    .framer-8pviyw .kt-outer-mid2,
+    .framer-8pviyw .kt-outer-mid3,
+    .framer-8pviyw .kt-outer-mid4 {
+      display: block;
+      position: absolute;
+      left: 0;
+      right: 0;
+      background-image: url("../framerusercontent.com/images/Ta8VvaJo4SZuTcgz4N8iLLSsLE_width=864&height=5217.webp");
+      background-size: 100% auto;
+      background-repeat: no-repeat;
+      z-index: 2;
+    }
+    .framer-8pviyw .kt-outer-cap {
+      top: -7px;
+      height: 115px;
+      background-position: top center;
+    }
+    .framer-8pviyw .kt-outer-mid {
+      top: 100px;
+      height: 88px;
+      background-position: center -36px;
+    }
+    .framer-8pviyw .kt-outer-mid2 {
+      top: 182px;
+      height: 88px;
+      background-position: center -36px;
+    }
+    .framer-8pviyw .kt-outer-mid3 {
+      top: 264px;
+      height: 88px;
+      background-position: center -36px;
+    }
+    .framer-8pviyw .kt-outer-mid4 {
+      top: 346px;
+      height: 88px;
+      background-position: center -36px;
     }
     .framer-98eqjf > :not(.framer-8pviyw) {
-      translate: 0 360px !important;
+      translate: 0 385px !important;
+    }
+    .framer-jab4b0 {
+      clip-path: inset(40px 0 0 0) !important;
     }
     .framer-98eqjf {
-      height: 2400px !important;
+      height: 2450px !important;
       overflow: visible !important;
     }
-    .kt-main-inner { padding: 10px 12px; }
+    .kt-main-inner { padding: 10px 10px; }
     .kt-main-frame { padding: 12px 12px; gap: 6px; }
     .kt-main-title { font-size: clamp(22px, 5.8vw, 28px); }
-    .kt-main-photo { max-height: 410px; }
+    .kt-main-photo { max-height: 385px; }
   }
   /* Hide bottom white spacer so page ends cleanly at the lotus pond & elephant artwork */
   .framer-ie3i0y {
